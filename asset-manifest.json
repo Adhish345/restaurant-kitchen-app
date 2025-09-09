@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/restaurant-kitchen-app/static/css/main.26335146.css",
+    "main.js": "/restaurant-kitchen-app/static/js/main.633a791c.js",
+    "static/js/453.f0e6db13.chunk.js": "/restaurant-kitchen-app/static/js/453.f0e6db13.chunk.js",
+    "index.html": "/restaurant-kitchen-app/index.html",
+    "main.26335146.css.map": "/restaurant-kitchen-app/static/css/main.26335146.css.map",
+    "main.633a791c.js.map": "/restaurant-kitchen-app/static/js/main.633a791c.js.map",
+    "453.f0e6db13.chunk.js.map": "/restaurant-kitchen-app/static/js/453.f0e6db13.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.26335146.css",
+    "static/js/main.633a791c.js"
+  ]
+}
